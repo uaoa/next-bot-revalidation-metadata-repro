@@ -1,0 +1,5 @@
+node_modules
+.next
+server.log
+bot-patched.html
+bun.lock
